@@ -7,6 +7,8 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    font-style: italic;
+    background-color: aquamarine;
   }
   
   .image {
@@ -28,14 +30,14 @@
     cursor: pointer;
     border: none;
     border-radius: 5px;
-    background-color: #3498db;
+    background-color: #db3442;
     color: #fff;
     transition: background-color 0.3s;
   }
   
   .like-button:hover,
   .dislike-button:hover {
-    background-color: #2980b9;
+    background-color: #a129b9;
   }
   
   #reactInfo{
